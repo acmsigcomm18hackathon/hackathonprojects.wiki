@@ -65,3 +65,9 @@ List of proposed Hackathon challenges
 ### UC Louvain
 
 [IPv6 Segment Routing](https://github.com/acmsigcomm18hackathon/hackathonprojects/wiki/UC-Louvain)
+
+***
+
+### University Politehnica of Bucharest
+
+[SOCKS version 6](https://github.com/acmsigcomm18hackathon/hackathonprojects/wiki/University-Politehnica-of-Bucharest)
