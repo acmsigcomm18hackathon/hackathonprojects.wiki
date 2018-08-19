@@ -71,3 +71,5 @@ Note: Running a kernel with MPTCP support is definitely a plus, but it's not req
 	* [libsocks6util](https://github.com/45G/libsocks6util)
 	* [sixtysocks](https://github.com/vlolteanu/sixtysocks) (feature-rich proxifier and proxy; under heavy development)
 	* [Prototype based on Shadowsocks](https://github.com/45G/shadowsocks-libev) (basic feature set, but based on a popular codebase)
+
+If you are interested, please contact Vladimir Olteanu (vladimir.olteanu@cs.pub.ro)
