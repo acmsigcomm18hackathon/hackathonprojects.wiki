@@ -71,3 +71,7 @@ List of proposed Hackathon challenges
 ### University Politehnica of Bucharest
 
 [SOCKS version 6](https://github.com/acmsigcomm18hackathon/hackathonprojects/wiki/University-Politehnica-of-Bucharest)
+
+### Hongik University, South Korea
+
+[NEC: An Open Source Framework for Name Data Networking (NDN), Edge Computing, and Cloud Computing]()
