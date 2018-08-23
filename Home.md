@@ -74,4 +74,4 @@ List of proposed Hackathon challenges
 
 ### Hongik University, South Korea
 
-[NEC: An Open Source Framework for Name Data Networking (NDN), Edge Computing, and Cloud Computing]()
+[NEC: An Open Source Framework for Name Data Networking (NDN), Edge Computing, and Cloud Computing](https://github.com/acmsigcomm18hackathon/hackathonprojects/wiki/Hongik-University,-South-Korea)
