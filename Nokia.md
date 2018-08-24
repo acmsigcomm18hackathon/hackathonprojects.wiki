@@ -16,9 +16,15 @@ Android programming
 Object recognition algorithm to be developed for a specific type of yet unknown object. 
 ### Challenge
 Trained object recognition algorithms are commonly available with the predefined list of recognized objects. Providing simple/efficient means to extend the list of recognized objects with limited training data is the challenge.
+
+You may find an example for the extension task here: 
+https://medium.com/practical-deep-learning/a-complete-transfer-learning-toolchain-for-semantic-segmentation-3892d722b604
+
+You’ll be able to take photos about the new object to be recognized by the algorithm at the Hackathon venue. Generating good training data is also part of the challenge.
+
 ### Given asset
-Laptop with trained object recognition algorithm
-tensorflow API 
+Install Google Tensorflow (https://www.tensorflow.org/) on your laptop with a model trained on the COCO dataset (http://cocodataset.org/), this is an example for that.
+
 ### Required competence
 Linux
 Python
