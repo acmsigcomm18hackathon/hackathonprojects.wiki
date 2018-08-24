@@ -31,13 +31,13 @@ slack?) as best I can given the time difference.*
   - `KvmHost`
 
 - New Switch/Router types
-  - QuaggaRouter
+  - `QuaggaRouter`
   - Some prior work in ONOS
 
 - Easy support for AS modeling (including BGP)
   - Some prior work in ONOS, Faucet
 
-- MiniEdit (GUI) enhancements?
+- `MiniEdit` (GUI) enhancements?
 
 - Upstream support for new controllers (e.g. Faucet, ONOS)
 
