@@ -29,11 +29,9 @@ Mininet contributed a number of very interesting challenges:
 
 <img src="http://1000logos.net/wp-content/uploads/2017/03/Nokia-Logo.png" data-canonical-src="http://1000logos.net/wp-content/uploads/2017/03/Nokia-Logo.png" width="60"  align="right" />
 
-1. [On demand wireless service placement](https://github.com/acmsigcomm18hackathon/hackathonprojects/wiki/Nokia#on-demand-wireless-service-placement)
-2. [Extandable object recognition system](https://github.com/acmsigcomm18hackathon/hackathonprojects/wiki/Nokia#extandable-object-recognition-system)
-3. [Information spread in social network](https://github.com/acmsigcomm18hackathon/hackathonprojects/wiki/Nokia#information-spread-in-social-network)
-4. [Container and Virtal Machine ecosystem](https://github.com/acmsigcomm18hackathon/hackathonprojects/wiki/Nokia#container-and-virtal-machine-ecosystem)
-5. [Crowd mobility](https://github.com/acmsigcomm18hackathon/hackathonprojects/wiki/Nokia#crowd-mobility)
+1. [Extandable object recognition system](https://github.com/acmsigcomm18hackathon/hackathonprojects/wiki/Nokia#extandable-object-recognition-system)
+2. [Information spread in social network](https://github.com/acmsigcomm18hackathon/hackathonprojects/wiki/Nokia#information-spread-in-social-network)
+3. [Crowd mobility](https://github.com/acmsigcomm18hackathon/hackathonprojects/wiki/Nokia#crowd-mobility)
 
 ***
 
