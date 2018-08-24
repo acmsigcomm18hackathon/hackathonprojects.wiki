@@ -1,4 +1,4 @@
-v# Hackathon at ACM SIGCOMM 2018
+# Hackathon at ACM SIGCOMM 2018
 
 List of proposed Hackathon challenges 
 
