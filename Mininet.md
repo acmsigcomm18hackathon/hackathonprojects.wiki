@@ -14,7 +14,7 @@ We can chat on Hackathon slack and I will try to help you out.
 
 ## Enhancements to Mininet
 
-Note: these are just starter ideas - you can do whatever you want and whatever you think might be useful! Also I didn't come up with all of these ideas but I can try to decipher them if needed.
+These are just starter ideas - you can do whatever you want and whatever you think might be useful! Also I didn't come up with all of these ideas but I can try to decipher them if needed.
 
 - Enhance `ServerNode` (host with enhanced isolation)
   - get it to work with Ubuntu 16.04 and 18.04 LTS
