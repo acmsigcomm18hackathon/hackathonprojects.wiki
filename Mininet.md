@@ -3,7 +3,7 @@ Also note these are just suggestions - if you have your own Mininet feature you 
 to add or project you'd like to work on, please do so and I can try to assist (via hackathon
 slack?) as best I can given the time difference.*
 
-## Useful Mininet References
+### Useful Mininet References
 
 - [Mininet Documentation](docs.mininet.org)
 - [Introduction to Mininet](/mininet/mininet/wiki/Introduction-to-Mininet)
