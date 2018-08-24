@@ -22,7 +22,7 @@ slack?) as best I can given the time difference.*
    - Intel DPDK switch (need to get you more details)
 
 - Better support for IPv6
-  - make sure IP() and setIP() work properly
+  - make sure `IP()` and `setIP()` work properly
   - automatic IPv6 address assignment
   
 - New (heavyweight) host/node types
