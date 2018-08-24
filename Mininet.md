@@ -4,6 +4,9 @@ to add or project you'd like to work on, please do so and I can try to assist (v
 slack?) as best I can given the time difference.]
 
 
+- [Mininet Documentation](docs.mininet.org)
+- [Introduction to Mininet](/mininet/mininet/wiki/Introduction-to-Mininet)
+- [Subclassing for Fun and Profit](https://docs.google.com/presentation/d/1T9MSwVesvNZAasgB6UyGwpZpK4E2pMKRkVqTX8pf4OA/)
 
 ## Enhancements to Mininet
 
