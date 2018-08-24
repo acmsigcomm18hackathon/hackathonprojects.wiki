@@ -53,6 +53,11 @@ slack?) as best I can given the time difference.*
 - 'Pure Python' Mininet
   - rewrite `mnexec` in python
 
+- Fix interoperability between `TCLink` and OVS's bandwidth limits
+  - there is prior work on this
+
+- Fix interoperability between `TCLink` and `UserSwitch` queues
+
 ## Applications on Mininet
 
 - Projects that leverage OpenFlow or P4Runtime for SDN are good candidates (some examples of using Mininet in ONOS project)
