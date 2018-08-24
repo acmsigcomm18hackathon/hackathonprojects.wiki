@@ -47,6 +47,9 @@ These are just starter ideas - you can do whatever you want and whatever you thi
   - See `QuaggaRouter` above
   - Some prior work in ONOS, Faucet
 
+- Merge in MultiOVS support
+  - Faster startup for large networks
+
 - `MiniEdit` (GUI) enhancements?
 
 - Upstream support for new controllers (e.g. Faucet, ONOS)
