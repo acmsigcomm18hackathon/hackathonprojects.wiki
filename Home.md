@@ -7,9 +7,9 @@ List of proposed Hackathon challenges
 
 Mininet contributed a number of very interesting challenges:
 
-1. [Enhancements to Miniet](https://github.com/acmsigcomm18hackathon/hackathonprojects/wiki/Mininet#enhancements-to-mininet)
+1. [Enhancements to Mininet](https://github.com/acmsigcomm18hackathon/hackathonprojects/wiki/Mininet#enhancements-to-mininet)
 2. [Applications on Mininet](https://github.com/acmsigcomm18hackathon/hackathonprojects/wiki/Mininet#applications-on-mininet)
-3. [Applications on Onos](https://github.com/acmsigcomm18hackathon/hackathonprojects/wiki/Mininet#applications-on-onos)
+3. [Applications on ONOS](https://github.com/acmsigcomm18hackathon/hackathonprojects/wiki/Mininet#applications-on-onos)
 
 ***
 
