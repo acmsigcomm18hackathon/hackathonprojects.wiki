@@ -10,7 +10,7 @@ We can chat on Hackathon slack and I will try to help you out.
 
 - [Mininet Documentation](docs.mininet.org)
 - [Introduction to Mininet](/mininet/mininet/wiki/Introduction-to-Mininet)
-- [Subclassing for Fun and Profit](https://docs.google.com/presentation/d/1T9MSwVesvNZAasgB6UyGwpZpK4E2pMKRkVqTX8pf4OA/)
+- [Subclassing for Fun and Profit](https://docs.google.com/presentation/d/1qGDol2sQtV7TXOUTD_N7mnjlizuXmJIuE3OkKLYlwYs/)
 
 ## Enhancements to Mininet
 
