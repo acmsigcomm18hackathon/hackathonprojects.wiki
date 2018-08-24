@@ -1,8 +1,9 @@
-[BL Note: I don't entirely understand all of these ideas, but can provide my best guess.
+*BL Note: I don't entirely understand all of these ideas, but can provide my best guess!
 Also note these are just suggestions - if you have your own Mininet feature you would like
 to add or project you'd like to work on, please do so and I can try to assist (via hackathon
-slack?) as best I can given the time difference.]
+slack?) as best I can given the time difference.*
 
+## Useful Mininet References
 
 - [Mininet Documentation](docs.mininet.org)
 - [Introduction to Mininet](/mininet/mininet/wiki/Introduction-to-Mininet)
@@ -22,7 +23,7 @@ slack?) as best I can given the time difference.]
 
 - Better support for IPv6
   - make sure IP() and setIP() work properly
-  - automatic address assignment
+  - automatic IPv6 address assignment
   
 - New (heavyweight) host/node types
   - `DockerHost` (there are multiple existing implementations of this)
