@@ -1,3 +1,5 @@
+### Welcome to the SIGCOMM/Mininet Hackathon!
+
 Is there a particular feature that you would like to see added to Mininet?
 
 Why not try prototyping it at the SIGCOMM Hackathon!!
