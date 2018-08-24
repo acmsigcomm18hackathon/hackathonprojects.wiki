@@ -1,7 +1,7 @@
-*BL Note: I don't entirely understand all of these ideas, but can provide my best guess!
-Also note these are just suggestions - if you have your own Mininet feature you would like
-to add or project you'd like to work on, please do so and I can try to assist (via hackathon
-slack?) as best I can given the time difference.*
+Is there a particular feature that you would like to see added to Mininet?
+
+Why not try prototyping it at the SIGCOMM Hackathon!!
+
 
 ### Useful Mininet References
 
