@@ -1,6 +1,17 @@
-# Hackathon at ACM SIGCOMM 2018
+v# Hackathon at ACM SIGCOMM 2018
 
 List of proposed Hackathon challenges 
+
+
+### Mininet
+
+Mininet contributed a number of very interesting challenges:
+
+1. [Enhancements to Miniet](https://github.com/acmsigcomm18hackathon/hackathonprojects/wiki/Mininet#enhancements-to-mininet)
+2. [Applications on Mininet](https://github.com/acmsigcomm18hackathon/hackathonprojects/wiki/Mininet#applications-on-mininet)
+3. [Applications on Onos](https://github.com/acmsigcomm18hackathon/hackathonprojects/wiki/Mininet#applications-on-onos)
+
+***
 
 ### GNS3
 
