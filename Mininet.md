@@ -32,9 +32,14 @@ slack?) as best I can given the time difference.*
 
 - New Switch/Router types
   - `QuaggaRouter`
-  - Some prior work in ONOS
+    - Some prior work in ONOS
 
-- Easy support for AS modeling (including BGP)
+- Better support for mobile/WiFi network modeling
+  - make it easy to model mobile hosts
+  - make it easy to model abstracted access points
+
+- Easy support for AS (Autonomous System/ISP) modeling (including BGP)
+  - See `QuaggaRouter` above
   - Some prior work in ONOS, Faucet
 
 - `MiniEdit` (GUI) enhancements?
@@ -45,7 +50,11 @@ slack?) as best I can given the time difference.*
    - In industry, helpful for CI testing and deployment
    - Make research more reproducible (how?)
 
-- Cluster edition; there is a lot of prior work, but still opportunities to enhance or try new approaches
+- Cluster Edition; there is a lot of prior work, but still opportunities to enhance or try new approaches
+   - build a solid test infrastructure for Cluster Edition using `ServerNode`
+   - simplify installation and configuration of Cluster Edition
+   - test and verify the various link type
+     - perhaps add other link types if it's useful?
    - Could use Kubernetes or Docker Swarm?
 
 - Vagrant support for Mininet environment (lower priority) ?
@@ -57,6 +66,11 @@ slack?) as best I can given the time difference.*
   - there is prior work on this
 
 - Fix interoperability between `TCLink` and `UserSwitch` queues
+
+- Generate VMs on hosted CI infrastructure
+  - regular "nightly build" VMs
+  - Ubuntu VMs for x86
+  - Ubuntu VMs for Raspberry Pi
 
 ## Applications on Mininet
 
