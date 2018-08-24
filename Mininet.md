@@ -43,7 +43,7 @@ These are just starter ideas - you can do whatever you want and whatever you thi
   - make it easy to model mobile hosts
   - make it easy to model abstracted access points
 
-- Easy support for AS (Autonomous System/ISP) modeling (including BGP)
+- Easy support for AS (Autonomous System/ISP) modeling (notably BGP support)
   - See `QuaggaRouter` above
   - Some prior work in ONOS, Faucet
 
