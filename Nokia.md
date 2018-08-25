@@ -40,25 +40,25 @@ wifi internet connection, offline data set for motion sensor logs, description o
 * wifi internet connection
 * offline data set for motion sensor logs and location data; the format of the data:
 
-Sendor data:
-    SENSOR_TIMESTAMP : unix epoch time [ms]
-    SENSOR_TYPE      : as per Android Sensor API
-    SENSOR_DATA_X    : sensor X value
-    SENSOR_DATA_Y    : sensor Y value
-    SENSOR_DATA_Z    : sensor Z value
+Sendor data:<BR>
+    SENSOR_TIMESTAMP : unix epoch time [ms]<BR>
+    SENSOR_TYPE      : as per Android Sensor API<BR>
+    SENSOR_DATA_X    : sensor X value<BR>
+    SENSOR_DATA_Y    : sensor Y value<BR>
+    SENSOR_DATA_Z    : sensor Z value<BR>
 
-Location data:
-    LOCATION_TIMESTAMP : unix epoch time [ms]
-    LOCATION_DATA_LAT  : latitude [deg]
-    LOCATION_DATA_LON  : longitude [deg]
-    LOCATION_DATA_ALT  : altitude [m]
-    LOCATION_DATA_ACC  : accuracy [m]
-    LOCATION_DATA_VEL  : velocity [m/s]
+Location data:<BR>
+    LOCATION_TIMESTAMP : unix epoch time [ms]<BR>
+    LOCATION_DATA_LAT  : latitude [deg]<BR>
+    LOCATION_DATA_LON  : longitude [deg]<BR>
+    LOCATION_DATA_ALT  : altitude [m]<BR>
+    LOCATION_DATA_ACC  : accuracy [m]<BR>
+    LOCATION_DATA_VEL  : velocity [m/s]<BR>
 
 * description of the Budapest public transport
-Option 1: can be downloaded in the Google developed GTFS (General Transit Feed Specification) format from here:
+Option 1: can be downloaded in the Google developed GTFS (General Transit Feed Specification) format from here:<BR>
 http://www.bkk.hu/gtfs/budapest_gtfs.zip
-Option 2: can be queried via the API of the BKK Futár (http://futar.bkk.hu/), here is the API specification:
+Option 2: can be queried via the API of the BKK Futár (http://futar.bkk.hu/), here is the API specification:<BR>
 https://bkkfutar.docs.apiary.io/#reference/0/search/search?console=1
 
 ### Required competence
