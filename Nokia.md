@@ -60,5 +60,7 @@ http://www.bkk.hu/gtfs/budapest_gtfs.zip<BR>
 Option 2: can be queried via the API of the BKK Futár (http://futar.bkk.hu/), here is the API specification:<BR>
 https://bkkfutar.docs.apiary.io/#reference/0/search/search?console=1
 
+[BKK API Description](https://github.com/acmsigcomm18hackathon/hackathonprojects/blob/master/BKK-API-description.pdf)
+
 ### Required competence
 web API usage, data mining, analytics skills, “R” or python programming skills
