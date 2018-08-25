@@ -33,9 +33,33 @@ analytics
 ### Description
 Smart public transport will have an important role in future smart cities. Identifying travel routes, the way of transports used by travelers is crucial to support route planning and public transport optimization use cases. Collecting crowd travel data (data collected by individual commuters with their mobile devices) and analyzing them provides a chance to determine the travelling behaviors of the masses. Nokia has developed an Android client that collects travel related information from friendly users’ mobile devices (e.g. location related KPIs, motion sensor data) that is uploaded and stored in a backend server. These device logs together with the Budapest public transport information (available through open APIs) will be used for the challenge.
 ### Challenge
-* Find out the way of transport (which bus/tram lines used…) from the travelers’ logs. Map the offline, user collected mobile device sensor logs with BKK travel information gathered from BKK API. Create an analytical model for transport type prediction.
+* Find out the way of transport (which bus/tram lines used…) from the travelers’ logs. Map the offline, user collected mobile device sensor logs with BKK travel information gathered from BKK API. Create an analytical model for transport type prediction, i.e. to infer transportation type bus/tram for the sensor (e.g. acceleration) data
 * Find out bus/tram stops from the travelers’ logs. Create an analytical model for predicting bus/tram stop locations.
 ### Given asset
 wifi internet connection, offline data set for motion sensor logs, description of the Budapest public transport APIs
+* wifi internet connection
+* offline data set for motion sensor logs and location data; the format of the data:
+
+Sendor data:
+    SENSOR_TIMESTAMP : unix epoch time [ms]
+    SENSOR_TYPE      : as per Android Sensor API
+    SENSOR_DATA_X    : sensor X value
+    SENSOR_DATA_Y    : sensor Y value
+    SENSOR_DATA_Z    : sensor Z value
+
+Location data:
+    LOCATION_TIMESTAMP : unix epoch time [ms]
+    LOCATION_DATA_LAT  : latitude [deg]
+    LOCATION_DATA_LON  : longitude [deg]
+    LOCATION_DATA_ALT  : altitude [m]
+    LOCATION_DATA_ACC  : accuracy [m]
+    LOCATION_DATA_VEL  : velocity [m/s]
+
+* description of the Budapest public transport
+Option 1: can be downloaded in the Google developed GTFS (General Transit Feed Specification) format from here:
+http://www.bkk.hu/gtfs/budapest_gtfs.zip
+Option 2: can be queried via the API of the BKK Futár (http://futar.bkk.hu/), here is the API specification:
+https://bkkfutar.docs.apiary.io/#reference/0/search/search?console=1
+
 ### Required competence
 web API usage, data mining, analytics skills, “R” or python programming skills
