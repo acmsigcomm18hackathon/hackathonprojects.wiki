@@ -45,7 +45,9 @@ These are just starter ideas - you can do whatever you want and whatever you thi
 
 - Easy support for AS (Autonomous System/ISP) modeling (notably BGP support)
   - See `QuaggaRouter` above
+  - or maybe BIRD etc.
   - Some prior work in ONOS, Faucet
+  - ideally easy `mn` command-line dynamic generation and automatic configuration
 
 - Merge in MultiOVS support
   - Faster startup for large networks
