@@ -17,7 +17,9 @@ We can chat on Hackathon slack and I will try to help you out.
 These are just starter ideas - you can do whatever you want and whatever you think might be useful! Also I didn't come up with all of these ideas but I can try to decipher them if needed.
 
 - Enhance `ServerNode` (host with enhanced isolation)
-  - get it to work with Ubuntu 16.04 and 18.04 LTS
+  - get `ServerNode` to work with Ubuntu 18.04/16.04/14.04
+  - (unfortunately the overlayfs API changed across kernels)
+  - add tests
   - rebase and merge against master
 
 - Native/upstream support for P4 switches in Mininet (there is some existing work in ONOS)
