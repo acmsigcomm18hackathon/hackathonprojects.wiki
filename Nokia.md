@@ -55,9 +55,9 @@ Location data:<BR>
     LOCATION_DATA_ACC  : accuracy [m]<BR>
     LOCATION_DATA_VEL  : velocity [m/s]<BR>
 
-* description of the Budapest public transport
+* description of the Budapest public transport<BR>
 Option 1: can be downloaded in the Google developed GTFS (General Transit Feed Specification) format from here:<BR>
-http://www.bkk.hu/gtfs/budapest_gtfs.zip
+http://www.bkk.hu/gtfs/budapest_gtfs.zip<BR>
 Option 2: can be queried via the API of the BKK Futár (http://futar.bkk.hu/), here is the API specification:<BR>
 https://bkkfutar.docs.apiary.io/#reference/0/search/search?console=1
 
