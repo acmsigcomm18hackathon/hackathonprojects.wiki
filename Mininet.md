@@ -37,9 +37,11 @@ These are just starter ideas - you can do whatever you want and whatever you thi
   - `LxcHost`
   - `KvmHost`
 
-- New Switch/Router types
+- New Switch/Router/forwarding node types
   - `QuaggaRouter`
     - Some prior work in ONOS
+  - eBPF switch
+  - others?
 
 - Better support for mobile/WiFi network modeling
   - make it easy to model mobile hosts
