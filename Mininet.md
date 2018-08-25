@@ -1,8 +1,8 @@
 ### Welcome to the SIGCOMM/Mininet Hackathon!
 
-Is there a particular feature that you would like to see added to Mininet?
+_**Is there a particular feature that you would like to see added to Mininet?**_
 
-Why not try prototyping it at the SIGCOMM Hackathon!!
+_**Why not try prototyping it at the SIGCOMM Hackathon!!**_
 
 We can chat on Hackathon slack and I will try to help you out.
 
@@ -41,6 +41,7 @@ These are just starter ideas - you can do whatever you want and whatever you thi
   - `QuaggaRouter`
     - Some prior work in ONOS
   - eBPF switch
+  - possible improvements to or derivatives of `LinuxRouter`
   - others?
 
 - Better support for mobile/WiFi network modeling
